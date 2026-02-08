@@ -1,0 +1,5 @@
+# Separate cloned repo
+yay/
+
+# Claude Code local settings
+.claude/
